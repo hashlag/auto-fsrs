@@ -89,7 +89,7 @@ mod tests {
             assert_eq!(16, matrix.size());
 
             for idx in 0..matrix.size() {
-                assert_eq!(0, matrix[idx as usize]);
+                assert_eq!(0, matrix[idx]);
             }
         }
 
@@ -98,7 +98,7 @@ mod tests {
             assert_eq!(32, matrix.size());
 
             for idx in 0..matrix.size() {
-                assert_eq!(0, matrix[idx as usize]);
+                assert_eq!(0, matrix[idx]);
             }
         }
 
@@ -107,7 +107,7 @@ mod tests {
             assert_eq!(64, matrix.size());
 
             for idx in 0..matrix.size() {
-                assert_eq!(0, matrix[idx as usize]);
+                assert_eq!(0, matrix[idx]);
             }
         }
     }
@@ -124,11 +124,11 @@ mod tests {
         assert_eq!(0, matrix[0]);
 
         for idx in 0..matrix.size() {
-            matrix[idx as usize] = idx as u32;
+            matrix[idx] = idx as u32;
         }
 
         for idx in 0..matrix.size() {
-            assert_eq!(idx as u32, matrix[idx as usize]);
+            assert_eq!(idx as u32, matrix[idx]);
         }
 
         matrix[1] = u32::MAX;
