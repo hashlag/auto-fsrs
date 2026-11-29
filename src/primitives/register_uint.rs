@@ -99,6 +99,7 @@ mod tests {
     }
 
     #[test]
+    #[allow(clippy::bool_assert_comparison)]
     fn get_bit_test() {
         {
             let value: u16 = 0b1000_0000_0000_0000u16;
